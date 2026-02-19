@@ -1,0 +1,146 @@
+.contact{
+    margin-top: 50px;
+}
+.contact-container{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin-left: 100px;
+}
+.contact-img img{
+    width: 500px;
+    height: 550px;
+    border: none;
+    border-radius: 200px 200px 0 0;
+}
+.our-cont{
+    color: orange;
+    font-size: 25px;
+    font-weight: bold;
+}
+.easy{
+    font-size: 35px;
+    color: rgb(79, 79, 79);
+    font-weight: bold;
+}
+.calls{
+    border: 1px solid rgb(248, 239, 239);
+    margin-top: 30px;
+}
+.call{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 255, 248);
+    height: 100px;
+    width: 300px; 
+    border: 1px solid rgb(242, 203, 203);
+    margin : 10px;
+    transition: all 300ms ease-in;
+    box-shadow: 5px 5px 5px rgb(79, 79, 79);
+}
+.call:hover{
+    background-color: azure;
+    scale: 1.1;
+}
+.call span{
+    display: flex;
+    justify-content: center;
+}
+#chat2{
+    margin-left: 15px;
+}
+#message2{
+    margin-left: 15px;
+}
+.btn{
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    width: 80%;
+    line-height: 30px;
+    color: rgb(24, 24, 252);
+    transition: all 300ms ease-in;
+    font-weight: bold;
+    margin-left: 20px;
+    
+}
+.btn:hover{
+    transform: scale(1.1);
+    background-color:rgb(24, 24, 252);
+    color: white;
+}
+.call-chat{
+    display: flex;
+}
+.video-msg{
+    display: flex;
+    margin-top: 20px;
+}
+
+@media (max-width: 1024px) {
+    .contact-container {
+        margin-left: 40px; 
+        width: 95%;
+    }
+
+    .contact-img img {
+        width: 400px; 
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column-reverse; 
+        align-items: center;
+        margin-left: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .contact-img img {
+        width: 90%; 
+        max-width: 400px;
+        height: auto;
+        margin-top: 40px;
+        border-radius: 150px 150px 0 0;
+    }
+
+    .call-chat, .video-msg {
+        flex-direction: column; 
+        align-items: center;
+    }
+
+    .call {
+        width: 90%; 
+        max-width: 300px;
+        margin: 10px 0;
+    }
+
+    .easy {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .our-cont {
+        font-size: 20px;
+    }
+
+    .easy {
+        font-size: 24px;
+    }
+
+    .btn {
+        width: 90%; 
+        margin-left: 0;
+        align-self: center;
+    }
+
+    .call-chat, .video-msg {
+        margin-top: 10px;
+    }
+    
+    #chat2, #message2 {
+        margin-left: 0; 
+    }
+}

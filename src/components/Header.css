@@ -1,0 +1,99 @@
+.h-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #131110; /* Solid dark theme */
+    padding: 1rem 2rem;
+    color: white;
+    position: relative;
+    z-index: 99;
+}
+
+.h-menu {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.h-menu a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.8);
+    transition: all 300ms ease;
+}
+
+.h-menu a:hover {
+    color: white;
+    cursor: pointer;
+}
+
+.cnt-btn {
+    background: #4066ff;
+    padding: 10px 25px;
+    border-radius: 4px;
+    border: none;
+    transition: transform 0.3s ease;
+}
+
+.cnt-btn a {
+    color: white !important;
+    padding: 0 !important;
+}
+
+.cnt-btn:hover {
+    transform: scale(1.1);
+    background: #2549d3;
+}
+
+/* Hidden by default on Desktop */
+.menu-icon {
+    display: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+
+/* --- MOBILE RESPONSIVE LOGIC --- */
+
+@media (max-width: 768px) {
+    .menu-icon {
+        display: block; /* Show hamburger */
+    }
+
+    .h-menu {
+        position: absolute;
+        top: 100%; /* Sits right under the header */
+        right: 2rem;
+        flex-direction: column;
+        background: white;
+        color: black;
+        padding: 2rem;
+        border-radius: 10px;
+        align-items: flex-start;
+        box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+        gap: 1.5rem;
+        font-weight: 500;
+        
+        /* Hide menu by default */
+        display: none; 
+        transition: all 400ms ease;
+    }
+
+    /* When menu is opened via React state */
+    .h-menu.opened {
+        display: flex;
+        animation: slideDown 0.3s ease-out;
+    }
+
+    .h-menu a {
+        color: #1f3e72; /* Dark blue for readability on white */
+    }
+
+    .cnt-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

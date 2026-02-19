@@ -1,0 +1,202 @@
+
+.start-container{
+    display: flex;
+    width: 95%;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(56,82,192);
+    margin-left: 38px;
+    margin-top: 20px;
+    border-radius: 10px; 
+}
+.first-span{
+    margin-top: 20px;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+.second-span{
+    color: rgb(153, 150, 145);
+}
+.start-container button{
+    margin-bottom: 20px;
+    padding: 10px;
+    width: 15%;
+    background: #5a73d7;
+    border: 2 px solid white;
+    border-radius: 10px;
+    color: white;
+    transition: all 300ms ease-in;
+}
+.start-container button:hover{
+    scale: 1.1;
+}
+
+
+/* Dark blurred background for the professional look */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(31, 62, 114, 0.4); /* Blue-ish tint */
+  backdrop-filter: blur(8px); /* Modern blur effect */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Elegant Form Container */
+.enquiry-form {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 20px;
+  position: relative;
+  width: 95%;
+  max-width: 450px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  animation: slideUp 0.4s ease-out;
+}
+
+.enquiry-form h2 {
+  color: #1f3e72;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+  text-align: center;
+}
+
+.enquiry-form p {
+  color: #8c8c8c;
+  font-size: 0.9rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Inputs styling */
+.enquiry-form input, 
+.enquiry-form textarea {
+    width: 90%;
+  padding: 1rem;
+  margin: 1rem;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+  background: #f8fafc;
+}
+
+.enquiry-form input:focus, 
+.enquiry-form textarea:focus {
+  border-color: #4066ff;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(64, 102, 255, 0.1);
+}
+
+/* Modern Submit Button */
+.submit-btn {
+  background: linear-gradient(135deg, #4066ff 0%, #2949c6 100%);
+  color: white;
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: transform 0.2s active;
+  margin-top: 0.5rem;
+  margin-right: 10rem;
+}
+
+.submit-btn:hover {
+  box-shadow: 0 10px 20px rgba(64, 102, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #f1f5f9;
+  border: none;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  color: #64748b;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.close-btn:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+
+@media (max-width: 1024px) {
+    .start-container {
+        margin-left: auto; 
+        margin-right: auto;
+        width: 90%;
+    }
+
+    .start-container button {
+        width: 25%; 
+    }
+}
+
+@media (max-width: 768px) {
+    .start-container {
+        margin-left: auto;
+        margin-right: auto;
+        width: 95%;
+        padding: 20px; 
+        text-align: center;
+    }
+
+    .first-span {
+    }
+
+    .second-span {
+        font-size: 14px;
+    }
+
+    .start-container button {
+        margin-top: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .first-span {
+        font-size: 20px;
+    }
+
+    .start-container button {
+        width: 80%; 
+        padding: 12px;
+    }
+}

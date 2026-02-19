@@ -1,0 +1,115 @@
+.best{
+    color: orange;
+    font-size: 25px;
+    font-weight: bold;
+}
+.popular{
+    font-size: 35px;
+    color: rgb(79, 79, 79);
+}
+.re-head{
+    margin-bottom: 20px;
+    margin-left: 75px;
+    margin-top: 50px;
+}
+.re-card img{
+    width: 200px;
+}
+.re-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.re-price{
+    font-size: 18px;
+    color: rgb(112, 104, 104);
+    font-weight: bold;
+}
+.c-name{
+    font-size: 25px;
+    font-weight: 800;
+    color: rgb(90, 86, 189);
+}
+.c-detail{
+    font-size: small;
+    color: rgb(65, 65, 65);
+}
+.re-card:hover{
+    scale: 1.02;
+}
+.resident-container{
+    overflow: hidden;
+    position: relative;
+}
+.r-button {
+  top: 20px;            
+  right: 20px;           
+  display: flex;
+  gap: 10px;            
+  z-index: 1000;         
+}
+
+.r-button button {
+  background-color: #333;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.r-button button:hover {
+  background-color: #555;
+}
+
+
+@media (max-width: 1024px) {
+    .re-head {
+        margin-left: 40px; 
+    }
+}
+
+@media (max-width: 768px) {
+    .re-head {
+        margin-left: 0;
+        text-align: center; 
+        padding: 0 20px;
+    }
+
+    .r-button {
+        position: relative; 
+        justify-content: center; 
+        margin-top: 20px;
+        top: 0;
+        right: 0;
+    }
+
+    .popular {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .re-card img {
+        width: 180px; 
+    }
+
+    .best {
+        font-size: 20px;
+    }
+
+    .popular {
+        font-size: 24px;
+    }
+
+    .c-name {
+        font-size: 20px;
+    }
+
+    .r-button button {
+        padding: 8px 12px;
+        font-size: 16px;
+    }
+}

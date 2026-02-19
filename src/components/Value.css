@@ -1,0 +1,90 @@
+.val-left img{
+    width: 400px;
+    margin-left: 100px;
+    margin-top: 50px;
+    border-radius: 150px 150px 0 0;
+}
+.val-text{
+     color: orange;
+    font-size: 20px;
+    font-weight: bold;
+}
+.value{
+    display: flex;
+}
+.val-right{
+    margin-top: 50px;
+    margin-right: 100px;
+    width: 70%;
+}
+.val-give{
+    font-size: 25px;
+    color: rgb(79, 79, 79);
+}
+.span-div{
+    line-height: 2;
+}
+.val-question{
+    font-size: 22px;
+    color: rgb(85, 83, 83);
+}
+
+
+@media (max-width: 1024px) {
+    .val-left img {
+        width: 350px; 
+        margin-left: 40px; 
+    }
+
+    .val-right {
+        margin-right: 40px; 
+        width: 80%;
+    }
+}
+
+@media (max-width: 768px) {
+    .value {
+        flex-direction: column; 
+        align-items: center;
+        text-align: center;
+    }
+
+    .val-left img {
+        width: 80%; 
+        max-width: 350px;
+        margin-left: 0; 
+        margin-top: 30px;
+    }
+
+    .val-right {
+        margin: 30px 20px; 
+        width: 90%; 
+        text-align: center;
+    }
+
+    .val-give {
+        font-size: 22px;
+    }
+
+    .val-question {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .val-left img {
+        border-radius: 100px 100px 0 0; 
+    }
+
+    .val-text {
+        font-size: 18px;
+    }
+
+    .val-give {
+        font-size: 20px;
+    }
+
+    .span-div {
+        line-height: 1.6; 
+    }
+}
